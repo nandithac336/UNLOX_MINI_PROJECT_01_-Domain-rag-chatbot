@@ -1,0 +1,21 @@
+id,question,category,expected_source,expected_page,expected_keywords
+1,How many days of paid annual leave do employees get?,answerable,Leave_Policy.pdf,1,24
+2,How many unused annual leave days can be carried forward?,answerable,Leave_Policy.pdf,1,10
+3,How many sick leave days are allowed per year?,answerable,Leave_Policy.pdf,2,12
+4,When is a medical certificate required for sick leave?,answerable,Leave_Policy.pdf,2,2 consecutive
+5,How long is maternity leave?,answerable,Leave_Policy.pdf,3,26 weeks
+6,How many days of paternity leave do employees get?,answerable,Leave_Policy.pdf,3,10
+7,How early must planned leave of more than 3 days be applied for?,answerable,Leave_Policy.pdf,4,5 working days
+8,How is attendance calculated?,answerable,Employee_Handbook.pdf,2,biometric
+9,What is the minimum monthly attendance requirement?,answerable,Employee_Handbook.pdf,2,90
+10,After what time is a late mark recorded?,answerable,Employee_Handbook.pdf,2,10:15
+11,Which days must employees work from the office?,answerable,Employee_Handbook.pdf,1,Tuesday|Wednesday|Thursday
+12,How often are performance reviews held?,answerable,Employee_Handbook.pdf,4,twice
+13,How much is the employee referral bonus?,answerable,Employee_Handbook.pdf,4,"25000|25,000"
+14,What is the minimum password length?,answerable,IT_Security_Policy.pdf,1,12
+15,Within how many hours must a lost device be reported?,answerable,IT_Security_Policy.pdf,2,2 hours
+16,How long do vendor access accounts last?,answerable,IT_Security_Policy.pdf,4,30 days
+17,Who is the company CEO?,unavailable,,,
+18,What is the health insurance coverage amount?,unavailable,,,
+19,What is the company's current stock price?,unavailable,,,
+20,What is the capital of France?,unavailable,,,

@@ -1,0 +1,11 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+vector_store/saved_index/*
+!vector_store/saved_index/.gitkeep
+feedback.csv
+tests/evaluation_results.csv
+.DS_Store
